@@ -28,7 +28,7 @@ Every week,
 > > > https://www.w3schools.com/python/
 
 
-
-
+## More References
+> https://runestone.academy/runestone/books/published/pythonds/index.html
 
 
